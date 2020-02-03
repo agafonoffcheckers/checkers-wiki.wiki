@@ -2,8 +2,6 @@
 
 ### TODO
 
-[ ] Actual checkers gameplay
-
-[ ] Instant play without sign in
-
-[ ] Accounts for users
+* Actual checkers gameplay
+* Instant play without sign in
+* Accounts for users
